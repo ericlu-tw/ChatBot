@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-08-27T14:30:00.000Z",
+  "model": "deepseek/deepseek-r1:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你好，請介紹一下自己"
+    },
+    {
+      "role": "assistant",
+      "content": "你好！我是一個AI助手，專門設計來幫助回答問題和提供有用的資訊。我可以協助您進行對話、解答疑問、提供建議等等。有什麼我可以幫助您的嗎？"
+    },
+    {
+      "role": "user",
+      "content": "這個聊天程式有哪些功能？"
+    },
+    {
+      "role": "assistant",
+      "content": "這個聊天程式具備以下主要功能：\n\n1. **流式輸出** - 即時顯示回應，提升互動體驗\n2. **模型切換** - 可在不同AI模型間切換\n3. **對話保存** - 支援JSON、Markdown、TXT格式匯出\n4. **對話載入** - 可恢復之前保存的對話\n5. **自動重試** - 處理網路問題和速率限制\n6. **快捷鍵** - Enter發送，Shift+Enter換行\n\n這是一個功能完整的桌面聊天應用程式！"
+    }
+  ],
+  "metadata": {
+    "total_messages": 4,
+    "user_messages": 2,
+    "assistant_messages": 2
+  }
+}
